@@ -23,10 +23,10 @@ library(ggsignif)
 
 ### Study Design
 #### Exp 1
-![Exp1 Method](Exp1_method.png)
+![Exp1 Method](Method_Exp1.png)
 
 #### Exp 2
-![Exp2 Method](Exp2_method.png)
+![Exp2 Method](Method_Exp3.png)
 
 
 ## Results
@@ -36,7 +36,9 @@ library(ggsignif)
 
 data <- read.csv('data.csv')
 data1 <- data[data$Exp == "Exp1", ]
-data2 <- data[data$Exp == "Exp2", ]
+data2 <- data[data$Exp == "Exp2", ] 
+
+# Exp 2 refers to the Exp 3 in the paper
 
 ```
 
